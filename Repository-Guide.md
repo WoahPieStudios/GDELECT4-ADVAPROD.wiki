@@ -15,3 +15,9 @@ The prefixes for naming a branch are as follows:
 - `bugfix-grappling_hook_aim`
 - `merge-grappling_controls_aim`
 - `documentation-grappling_hook_setup`
+
+# Merging to `main`
+By default, commits cannot be pushed on the `main` branch in order to keep the code clean and ensure that it is as stable as possible. In order to bring changes to main, commits would have to be merged from [pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). These commits are squashed before merging in order to condense all changes to one commit.
+<br> ![](attachments/before-squash.png)
+<br> ![](attachments/after-squash.png)
+After merging the pull request, it is recommended to delete the branch from the repository to avoid clutter as the branch history will still be seen in the pull request.
