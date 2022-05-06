@@ -21,3 +21,24 @@ By default, commits cannot be pushed on the `main` branch in order to keep the c
 <br> ![](attachments/before-squash.png)
 <br> ![](attachments/after-squash.png)
 After merging the pull request, it is recommended to delete the branch from the repository to avoid clutter as the branch history will still be seen in the pull request.
+
+# Submitting issues
+1. In the project repository, select `Issues` from the top menu.
+    ![](attachments/select-issues.gif)
+2. Press `New Issue` and select a template. If none are applicable from the templates, select `Open a blank issue` instead.
+    ![](attachments/select-template.gif)
+3. Write the contents of your issue. You can choose to follow or not the given templates depending on your needs.
+    ![](attachments/submit-issue.gif)
+4. If applicable, add the issue to a project. This would automatically add the issue to the appropriate board.
+    ![](attachments/add-project.gif)
+
+## Templates
+- Asset Import
+  - Create a report for assets that are not yet imported to the game.
+  - By default, the lead artist is assigned to these issues.
+- Bug Report
+  - Create a report for bugs found in the main branch.
+  - By default, the lead programmer is assigned to these issues.
+- Feature Request
+  - Create a report for a feature not yet found in the main branch.
+  - By default, the lead designer, programmer, and artist are assigned to these issues.
